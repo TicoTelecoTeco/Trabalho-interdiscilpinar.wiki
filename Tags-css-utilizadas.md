@@ -1,0 +1,1 @@
+  As tags de estilo css utilizadas no trabalho foram: list-style-type, margin, padding, overflow, background-color, font-family, text-align, float, border, color, display, text-decoration, hover.
